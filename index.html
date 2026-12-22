@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abbygail Eunice Talas – Business Analytics Student</title>
+<meta name="claude:search" content="Personal portfolio of Abby, an IT student majoring in business analytics. A floating pill menu, a big name header, an About section with a small profile photo, skills, a capstone project and contact links. Soft light mint design, like a modern developer resume site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfcfe;--surface:#fff;--ink:#26345a;--muted:#6b7893;--line:#e4e9f1;--accent:#5fbf92;--soft:#d9f2e6;--deep:#14532d;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Figtree",system-ui,sans-serif;font-size:1.0625rem;line-height:1.65}
+h1,h2,h3{font-family:"Bricolage Grotesque","Figtree",sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem}
+.menu{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--surface);border-bottom:1px solid var(--line)}
+.menu nav{display:flex;gap:.5rem;max-width:1000px;margin:0 auto;padding:.9rem 1.5rem;overflow-x:auto}
+.menu a{text-decoration:none;padding:.25rem .6rem;font-weight:500;white-space:nowrap;color:var(--ink)}
+.menu a:first-child{margin-left:auto}
+.menu a:hover,.menu a.on{color:#1f8a5b}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:11}
+.hero{position:relative;padding:5rem 0 4.5rem;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8%;top:8%;width:min(46vw,420px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--soft),transparent 70%);z-index:-1}
+.hero h1{font-size:clamp(2.6rem,8.5vw,5.5rem);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.hero h2{font-size:clamp(1.4rem,3.2vw,2rem);margin:1.25rem 0 .75rem}
+.hero p{max-width:34rem;color:var(--muted);font-size:1.15rem;margin:1.25rem 0 1.75rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.25rem}
+.btn{display:inline-flex;align-items:center;padding:.75rem 1.4rem;border-radius:12px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:var(--surface)}
+.btn.primary{background:var(--soft);border-color:var(--accent);color:var(--deep)}
+.btn:hover{filter:brightness(.97)}
+.pill{display:inline-flex;padding:.45rem 1rem;border:1.5px solid var(--accent);border-radius:999px;text-decoration:none;font-weight:500;background:var(--surface)}
+.pill:hover{background:var(--soft)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section h2{font-size:2rem;margin-bottom:1.5rem}
+.about{display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:start;max-width:46rem}
+.about p{margin:0 0 1rem}
+.photo{position:relative;width:132px;height:132px;border-radius:50%;border:4px solid var(--soft);background:var(--soft);display:grid;place-items:center;font:800 3rem "Bricolage Grotesque",sans-serif;color:var(--deep);overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+.grid div{padding:1.25rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.grid h3{font-size:1.1rem;margin-bottom:.5rem}
+.grid p{margin:0;color:var(--muted);font-size:.98rem}
+.sub{color:var(--muted);margin:-.75rem 0 1.75rem}
+.skillcols{display:block}
+.skillcard{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:16px;padding:1.5rem}
+.skillcard h3{font-size:1.2rem;margin-bottom:1rem}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;align-items:start}
+.devices{display:flex;gap:1.5rem;align-items:flex-end;justify-content:center;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:1.5rem;margin-bottom:1.25rem}
+.laptop{flex:1 1 320px;max-width:560px}
+.lid{background:#2b3a5c;padding:10px;border-radius:14px 14px 0 0}
+.base{height:12px;background:#c9d1e0;border-radius:0 0 14px 14px;margin:0 -3%}
+.phone{flex:0 0 140px}
+.frame{background:#2b3a5c;padding:7px;border-radius:24px}
+.screen{position:relative;background:var(--soft);color:var(--deep);font-weight:600;font-size:.85rem;text-align:center;display:grid;place-items:center;overflow:hidden}
+.lid .screen{aspect-ratio:16/10;border-radius:5px}
+.frame .screen{aspect-ratio:9/19;border-radius:18px}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+@media (max-width:600px){.devices{padding:1rem;gap:1rem}.phone{flex-basis:92px}}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+.chips li{padding:.35rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;font-weight:500;background:var(--bg)}
+@media (max-width:760px){.skillcols{grid-template-columns:1fr}}
+.project{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:1.5rem}
+.project h3{font-size:1.4rem;margin-bottom:.6rem}
+.project p{margin:.4rem 0 1rem;max-width:44rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;padding:0;margin:0 0 1rem;list-style:none}
+.tags li{font-size:.9rem;padding:.2rem .7rem;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.contact p{max-width:34rem;margin:0 0 1.5rem}
+footer{padding:2rem 0 2.5rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media (max-width:600px){.hero{padding:3rem 0}.about{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="menu">
+  <nav aria-label="Main">
+    <a href="#home" class="on">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<main>
+<div class="hero" id="home">
+  <div class="wrap">
+    <h1>Abbygail Eunice Talas</h1>
+    <p>I’m an IT student majoring in Business Analytics with skills in front-end, back-end, and database development. I’m seeking internships and entry-level roles in web development, mobile development, and business analytics.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:abbygaileunicetalas@gmail.com">Hire me</a>
+      <a class="btn" href="https://pastryproject.shop">View project</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section id="about">
+    <h2>About me</h2>
+    <div class="about">
+      <div class="photo" aria-hidden="false">A<img src="abby.jpg.png" alt="Photo of Abby" onerror="this.remove()"></div>
+      <div>
+        <p>I’m a business analytics student with an IT background. I enjoy turning data and messy, repeated tasks into clear, organized tools.</p>
+        <p><strong>My biggest project is our group capstone:</strong> an ordering and inventory management system with business analytics for a pastry business. See it at <a href="https://pastryproject.shop">pastryproject.shop</a>.</p>
+        <p>I want to keep learning and growing in data and business analytics, and I’m looking for chances to build my skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">The languages, frameworks and tools I use to build and ship projects.</p>
+    <div class="skillcols">
+      <div class="stack">
+        <div class="skillcard">
+          <h3>Core stack</h3>
+          <ul class="chips"><li>Laravel</li><li>React</li><li>Flutter</li><li>MySQL</li><li>PHP</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>JSON</li></ul>
+        </div>
+        <div class="skillcard">
+          <h3>Tools</h3>
+          <ul class="chips"><li>Power BI</li><li>Google Colab</li><li>Excel</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Project</h2>
+    <article class="project">
+      <div class="devices">
+        <div class="laptop"><div class="lid"><div class="screen">Computer screenshot<img src="pastry-project.png.png" alt="Pastry Project website on a computer" onerror="this.remove()"></div></div><div class="base"></div></div>
+        <div class="phone"><div class="frame"><div class="screen">Phone screenshot<img src="project-mobile.png.jpg" alt="Pastry Project website on a phone" onerror="this.remove()"></div></div></div>
+      </div>
+      <h3>Design and Development of Ordering and Inventory Management System for Pastry Project with Business Analytics</h3>
+      <p>A group capstone project for a cake business. It handles customer orders and stock, and includes business analytics so the owner can see what sells.</p>
+      <ul class="tags"><li>Capstone</li><li>Ordering</li><li>Inventory</li><li>Analytics</li></ul>
+      <a class="btn primary" href="https://pastryproject.shop">Visit pastryproject.shop</a>
+    </article>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Want to work together? Send me a message.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:abbygaileunicetalas@gmail.com">abbygaileunicetalas@gmail.com</a>
+      <a class="btn" href="https://github.com/abbyeun">GitHub</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<div class="wrap"><footer>© 2026 Abbygail Eunice Talas</footer></div>
+<script>
+(function(){var links=[].slice.call(document.querySelectorAll('.menu a'));var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+function set(){var y=window.scrollY+120,cur=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+window.addEventListener('scroll',set,{passive:true});set()})();
+</script>
+</body>
+</html>

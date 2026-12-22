@@ -12,7 +12,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Figtree",system-ui,sans-serif;font-size:1.0625rem;line-height:1.65}
-main{height:calc(100vh - var(--menu-height));height:calc(100svh - var(--menu-height));overflow-y:auto;overscroll-behavior:contain}
+main{min-height:calc(100vh - var(--menu-height));min-height:calc(100svh - var(--menu-height))}
 h1,h2,h3{font-family:"Bricolage Grotesque","Figtree",sans-serif;line-height:1.1;margin:0}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
@@ -98,7 +98,7 @@ footer{padding:2rem 0 2.5rem;color:var(--muted);font-size:.95rem;border-top:1px 
   </nav>
 </div>
 
-<main tabindex="0">
+<main>
 <div class="hero page-view is-active" id="home">
   <div class="wrap">
     <h1>Abbygail Eunice Talas</h1>
@@ -167,7 +167,7 @@ footer{padding:2rem 0 2.5rem;color:var(--muted);font-size:.95rem;border-top:1px 
 </main>
 
 <script>
-(function(){var links=[].slice.call(document.querySelectorAll('.menu a'));var main=document.querySelector('main');
+(function(){var links=[].slice.call(document.querySelectorAll('.menu a'));
 var prefersReducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
 var pages=[].slice.call(document.querySelectorAll('.page-view'));
 function updateMenuHeight(){document.documentElement.style.setProperty('--menu-height',navigation.getBoundingClientRect().height+'px')}
@@ -177,7 +177,7 @@ function showPage(id,updateHistory){
   pages.forEach(function(page){var active=page===activePage;page.hidden=!active;page.classList.toggle('is-active',active)});
   links.forEach(function(link){var active=link.getAttribute('href')==='#'+id;link.classList.toggle('on',active);if(active)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
   if(updateHistory&&window.location.hash!=='#'+id)history.pushState(null,'','#'+id);
-  main.scrollTop=0;
+  window.scrollTo({top:0,behavior:prefersReducedMotion.matches?'auto':'smooth'});
   return true;
 }
 function showPageFromHash(){var id=window.location.hash.slice(1);var page=document.getElementById(id);showPage(page&&page.classList.contains('page-view')?id:'home',false)}
